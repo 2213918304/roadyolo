@@ -1,0 +1,44 @@
+# ── 模型权重（超过 GitHub 100MB 限制，请用 Git LFS 或单独分发）──
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# ── 数据集（体积巨大，不纳入版本控制）────────────────────────
+data/
+
+# ── 训练输出（runs/ 下的 best.pt 也超限）─────────────────────
+runs/
+
+# ── 交付包 / 报告压缩包 ────────────────────────────────────────
+*.zip
+roadyolo_report/
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ── 后端敏感配置 ───────────────────────────────────────────────
+roadyolo-web/backend/.env
+roadyolo-web/backend/uploads/
+
+# ── 前端依赖 ────────────────────────────────────────────────────
+roadyolo-web/frontend/node_modules/
+roadyolo-web/frontend/dist/
+
+# ── 系统 / 编辑器 ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
